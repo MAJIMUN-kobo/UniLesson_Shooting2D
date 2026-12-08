@@ -23,12 +23,14 @@ public class BossEnemy : BaseEnemy
     public GameObject bulletPrefab;
     public float shotPower = 10.0f;
 
-    void Start()
+    protected override void Start()
     {
+        base.Start();
+
         currentState = BossState.Appear;
     }
 
-    void Update()
+    protected override void Update()
     {
         switch( currentState )
         {
@@ -52,6 +54,8 @@ public class BossEnemy : BaseEnemy
                 Dead();
                 break;
         }
+
+        base.Update();
     }
 
     // èoåªèàóù

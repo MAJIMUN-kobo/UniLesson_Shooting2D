@@ -15,7 +15,7 @@ public class BaseBullet : MonoBehaviour
     public GameManager GameManager { get { return _gameManager; } set { _gameManager = value; } }
 
     [Header(">> Base Settings")]
-    public GameObject owner;    // ’eŠÛ‚Ì”­ËÒ
+    private GameObject _owner;    // ’eŠÛ‚Ì”­ËÒ
     public float shotPower;     // ’eŠÛ‚Ì”­ËˆĞ—Í
     public float attack;        // ’eŠÛ‚ÌUŒ‚—Í
     public float lifeTime;      // ’eŠÛ‚Ìõ–½(•b)
@@ -39,7 +39,7 @@ public class BaseBullet : MonoBehaviour
     /// <param name="target">ƒ^[ƒQƒbƒg</param>
     public void Initialize( GameObject owner, float shotPower, float attack, float lifeTime, Vector3 direction, Transform target)
     {
-        this.owner = owner;
+        this._owner = owner;
         this.shotPower = shotPower;
         this.attack = attack;
         this.lifeTime = lifeTime;
